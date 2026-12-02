@@ -15,7 +15,7 @@
 | [CoreUi](https://github.com/CrebsTheCoder/CoreUi) | WIP Java UI library inspired by OreUI. |
 | [skPackets](https://github.com/CrebsTheCoder/skPackets) | A Skript addon adding packet syntaxes. |
 
-## Active But not made Humanely
+## Active But not made with Human
 | Project | Description |
 |---------|-------------|
 | [DanceDeck](https://github.com/CrebsTheCoder/DanceDeck) | Bring GIFs, animated images, and videos onto your Windows desktop |
